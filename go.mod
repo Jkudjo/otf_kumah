@@ -1,6 +1,6 @@
 module github.com/leg100/otf
 
-go 1.21
+go 1.23.0
 
 require (
 	cloud.google.com/go/pubsub v1.30.1
@@ -50,7 +50,7 @@ require (
 	golang.org/x/exp v0.0.0-20230811145659-89c5cff77bcb
 	golang.org/x/mod v0.11.0
 	golang.org/x/net v0.9.0
-	golang.org/x/oauth2 v0.7.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.1.0
 	google.golang.org/api v0.118.0
 	gopkg.in/cenkalti/backoff.v1 v1.1.0
@@ -58,8 +58,7 @@ require (
 
 require (
 	cloud.google.com/go v0.110.0 // indirect
-	cloud.google.com/go/compute v1.19.0 // indirect
-	cloud.google.com/go/compute/metadata v0.2.3 // indirect
+	cloud.google.com/go/compute/metadata v0.3.0 // indirect
 	cloud.google.com/go/iam v0.13.0 // indirect
 	github.com/Masterminds/goutils v1.1.1 // indirect
 	github.com/Masterminds/semver/v3 v3.1.1 // indirect
